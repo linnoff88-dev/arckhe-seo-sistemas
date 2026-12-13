@@ -434,7 +434,7 @@ def main(argv=None):
         description="Audita o SEO técnico do HTML que o servidor entrega: status, canônico, hreflang, noindex, "
                     "título/descrição, H1, JSON-LD, links internos e quebrados, imagens sem alt, sitemap, "
                     "robots.txt por finalidade de robô de IA e bloqueio de CDN/WAF. Só leitura, sem API.",
-        epilog="Exemplo: python3 auditor.py https://inema.club --max 50 --saida ../../exemplos/auditor/inema.club")
+        epilog="Exemplo: python3 auditor.py https://arckhe --max 50 --saida ../../exemplos/auditor/arckhe")
     ap.add_argument("url", help="URL inicial (home do site ou pasta de um guia no github.io)")
     ap.add_argument("--max", type=int, default=50, help="máximo de páginas a rastrear (padrão 50)")
     ap.add_argument("--pausa", type=float, default=1.0, help="segundos entre requisições (padrão 1.0; mínimo 0.5)")

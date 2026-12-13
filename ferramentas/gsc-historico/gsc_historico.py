@@ -13,7 +13,7 @@ Comandos:
 
 Exemplos:
   python3 gsc_historico.py importar ../../exemplos/gsc-historico/entrada --db /tmp/gsc.sqlite
-  python3 gsc_historico.py relatorio --db /tmp/gsc.sqlite --site inema.club --saida /tmp/gsc-rel
+  python3 gsc_historico.py relatorio --db /tmp/gsc.sqlite --site arckhe --saida /tmp/gsc-rel
 """
 from __future__ import annotations
 
@@ -298,7 +298,7 @@ def main(argv=None):
     a.add_argument('entradas', nargs='+', help='pasta(s) ou CSV')
     a.add_argument('--db', default='dados/gsc.sqlite', help='banco SQLite (padrão: dados/gsc.sqlite)')
     r = sub.add_parser('relatorio', help='gera relatorio.html, relatorio.json e CSVs')
-    r.add_argument('--site', required=True, help='nome do site como no CSV (ex.: inema.club)')
+    r.add_argument('--site', required=True, help='nome do site como no CSV (ex.: arckhe)')
     r.add_argument('--db', default='dados/gsc.sqlite')
     r.add_argument('--saida', default='saida/gsc-historico', help='pasta de saída')
     r.add_argument('--atual', help='semana (data de fim) analisada; padrão: a mais recente')

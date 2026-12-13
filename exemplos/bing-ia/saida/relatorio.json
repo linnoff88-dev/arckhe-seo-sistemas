@@ -1,5 +1,5 @@
 {
-  "site": "inema.pro",
+  "site": "arckhe.pro",
   "periodo": [
     "2026-10-06",
     "2026-10-11"
@@ -11,31 +11,31 @@
   "citadas_com_clique": [],
   "citadas_sem_clique": [
     {
-      "url": "https://news.inema.pro/en/noticias/slopmonster/",
+      "url": "https://news.arckhe.pro/en/noticias/slopmonster/",
       "citacoes": 23,
       "cliques_google": 0,
       "impressoes_google": 189
     },
     {
-      "url": "https://news.inema.pro/en/noticias/openai-dots/",
+      "url": "https://news.arckhe.pro/en/noticias/openai-dots/",
       "citacoes": 6,
       "cliques_google": 0,
       "impressoes_google": 15
     },
     {
-      "url": "https://news.inema.pro/es/noticias/claude-opus-5-5/",
+      "url": "https://news.arckhe.pro/es/noticias/claude-opus-5-5/",
       "citacoes": 4,
       "cliques_google": 0,
       "impressoes_google": 11
     },
     {
-      "url": "https://eventos.inema.pro/oswork/",
+      "url": "https://eventos.arckhe.pro/oswork/",
       "citacoes": 3,
       "cliques_google": 0,
       "impressoes_google": 0
     },
     {
-      "url": "https://news.inema.pro/en/noticias/guia-de-gestao-de-agentes-de-ia/",
+      "url": "https://news.arckhe.pro/en/noticias/guia-de-gestao-de-agentes-de-ia/",
       "citacoes": 2,
       "cliques_google": 0,
       "impressoes_google": 11
@@ -43,7 +43,7 @@
   ],
   "clique_sem_citacao": [
     {
-      "url": "https://eventos.inema.pro/jev/es/",
+      "url": "https://eventos.arckhe.pro/jev/es/",
       "cliques_google": 2,
       "impressoes_google": 22
     }

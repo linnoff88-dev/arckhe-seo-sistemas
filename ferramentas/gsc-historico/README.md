@@ -12,7 +12,7 @@ Guarda o Google Search Console para sempre. A interface e a API do Search Consol
 | Consultas novas que já têm página, mas fora da 1ª página | idem |
 | Páginas com impressão e 0 clique (reescrever título e descrição) | idem |
 
-Saída em `--saida`: `relatorio.html` (padrão INEMA dark), `relatorio.json`, `serie.csv`, `pauta.csv`, `melhorar.csv`, `paginas_sem_clique.csv`.
+Saída em `--saida`: `relatorio.html` (padrão ARCKHÉ AI dark), `relatorio.json`, `serie.csv`, `pauta.csv`, `melhorar.csv`, `paginas_sem_clique.csv`.
 
 ## De onde vem o dado
 
@@ -38,8 +38,8 @@ python3 gsc_historico.py importar ../../exemplos/gsc-historico/entrada --db dado
 # importado: 10 linha(s) de resumo, 244 linha(s) de consulta → dados/gsc.sqlite
 
 # 2. relatório de um site (semana mais recente × anterior; ou --atual / --anterior AAAA-MM-DD)
-python3 gsc_historico.py relatorio --db dados/gsc.sqlite --site inema.club --saida saida/inema.club
-# inema.club semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → saida/inema.club/relatorio.html
+python3 gsc_historico.py relatorio --db dados/gsc.sqlite --site arckhe --saida saida/arckhe
+# arckhe semana 2026-10-11 (comparada com 2026-10-04): sem marca 0 cliques / 157 impr.; subiram 15, caíram 15, pauta 18, páginas sem clique 5 → saida/arckhe/relatorio.html
 ```
 
 Toda semana, depois do `gsc_semanal.py`, rode o `importar` apontando para a pasta dele (ex.: `~/projetos/inemaseo/data/gsc/`). Pode ir no mesmo cron.
@@ -60,4 +60,4 @@ Toda semana, depois do `gsc_semanal.py`, rode o `importar` apontando para a past
 python3 -m unittest discover -s tests   # 10 testes, sem rede
 ```
 
-O exemplo em [`exemplos/gsc-historico/`](../../exemplos/gsc-historico/) usa os CSV reais de inema.club e inema.pro (16/09 a 11/10/2026), os mesmos números que já aparecem nos relatórios públicos do inemaSEO; uma consulta que parecia nome de pessoa foi retirada.
+O exemplo em [`exemplos/gsc-historico/`](../../exemplos/gsc-historico/) usa os CSV reais de arckhe e arckhe.pro (16/09 a 11/10/2026), os mesmos números que já aparecem nos relatórios públicos do inemaSEO; uma consulta que parecia nome de pessoa foi retirada.

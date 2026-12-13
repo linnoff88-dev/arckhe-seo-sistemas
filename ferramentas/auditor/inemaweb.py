@@ -22,7 +22,7 @@ from dataclasses import dataclass, field
 from html.parser import HTMLParser
 
 VERSAO = "1.0.0"
-UA_PROPRIO = f"inemaseo-auditor/{VERSAO} (+https://github.com/inematds/inemaseo-sistemas)"
+UA_PROPRIO = f"inemaseo-auditor/{VERSAO} (+https://github.com/linnoff88-dev/arckhe-seo-sistemas)"
 TOKEN_PROPRIO = "inemaseo-auditor"
 
 # ---------------------------------------------------------------------------
@@ -437,7 +437,7 @@ def normalizar(url: str) -> str:
 
 
 def resolver_inicio(coletor: "Coletor", url: str):
-    """Segue o redirecionamento da URL inicial (ex.: inema.club → www.inema.club) e devolve a base final."""
+    """Segue o redirecionamento da URL inicial (ex.: arckhe → https://linnoff88-dev.github.io/arckhe-seo-sistemas/arckhe-seo-sistemas) e devolve a base final."""
     url = url if "://" in url else "https://" + url
     u = urllib.parse.urlsplit(url)
     url = url if u.path else url + "/"

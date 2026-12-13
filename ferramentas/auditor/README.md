@@ -25,21 +25,21 @@ Cada achado sai com **uma linha de "como corrigir"** e a fonte.
 ## Uso
 
 ```bash
-python3 auditor.py https://inema.club --max 50 --saida ../../exemplos/auditor/inema.club
-python3 auditor.py https://eventos.inema.pro --max 50 -q
-python3 auditor.py https://inematds.github.io/rea-engenharia-reversa/guia/ --max 20   # só a pasta do guia
+python3 auditor.py https://arckhe --max 50 --saida ../../exemplos/auditor/arckhe
+python3 auditor.py https://eventos.arckhe.pro --max 50 -q
+python3 auditor.py https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/ --max 20   # só a pasta do guia
 python3 auditor.py --help
 ```
 
-Saída em `--saida`: `relatorio.html` (padrão INEMA dark), `auditoria.json` (tudo, para outra ferramenta), `achados.csv` (uma linha por achado × URL) e `paginas.csv`. No terminal: o resumo e os 5 primeiros achados críticos/importantes.
+Saída em `--saida`: `relatorio.html` (padrão ARCKHÉ AI dark), `auditoria.json` (tudo, para outra ferramenta), `achados.csv` (uma linha por achado × URL) e `paginas.csv`. No terminal: o resumo e os 5 primeiros achados críticos/importantes.
 
 Exemplos reais gerados em 19/10/2026: [`exemplos/auditor/`](../../exemplos/auditor/).
 
 ## Como ele se comporta (crawler educado)
 
-- User-Agent próprio: `inemaseo-auditor/1.0.0 (+https://github.com/inematds/inemaseo-sistemas)`; respeita o robots.txt para esse nome (cai no grupo `*`).
+- User-Agent próprio: `inemaseo-auditor/1.0.0 (+https://github.com/linnoff88-dev/arckhe-seo-sistemas)`; respeita o robots.txt para esse nome (cai no grupo `*`).
 - `--max` páginas (padrão 50), `--pausa` entre requisições (padrão 1 s, mínimo 0,5 s), `--timeout` 15 s, no máximo 2 MB por resposta, só GET.
-- Começa pela URL dada (se ela redireciona para outro host, ex.: `inema.club` → `www.inema.club`, segue o destino), depois as URLs do sitemap, depois os links internos e alternates hreflang. Escopo = mesmo host e mesma pasta da URL inicial (num `github.io` não sai do repositório).
+- Começa pela URL dada (se ela redireciona para outro host, ex.: `arckhe` → `https://linnoff88-dev.github.io/arckhe-seo-sistemas/arckhe-seo-sistemas`, segue o destino), depois as URLs do sitemap, depois os links internos e alternates hreflang. Escopo = mesmo host e mesma pasta da URL inicial (num `github.io` não sai do repositório).
 - Teste de CDN: **uma** requisição por robô, só na home, e **só se o robots.txt permitir aquele robô**.
 
 ## Limites honestos

@@ -45,14 +45,14 @@ Pela especificação do W3C Web Machine Learning Community Group, **Draft Commun
 - O acesso passa pela política `tools` (padrão `'self'`); `Permissions-Policy: tools=()` desliga a API.
 - O documento diz que **não é padrão W3C nem está na trilha de padrões**. Vale como preparação, não como fator de ranking.
 
-O detector lê os scripts inline e até `--max-scripts` (padrão 8) arquivos JS de mesma origem e procura `document.modelContext` + chamadas `.registerTool(` — inclusive por alias minificado (`let e=document.modelContext; e.registerTool({...})`, que é como o inema.club faz). `navigator.modelContext` (nome dos guias antigos e do origin trial) vale **parcial**, com aviso. Formulário com atributo `toolname` (forma declarativa do `webmcp-readiness`) é só citado: ele **não aparece no texto da especificação de 16/10/2026** — **[a confirmar]** se continua no explainer.
+O detector lê os scripts inline e até `--max-scripts` (padrão 8) arquivos JS de mesma origem e procura `document.modelContext` + chamadas `.registerTool(` — inclusive por alias minificado (`let e=document.modelContext; e.registerTool({...})`, que é como o arckhe faz). `navigator.modelContext` (nome dos guias antigos e do origin trial) vale **parcial**, com aviso. Formulário com atributo `toolname` (forma declarativa do `webmcp-readiness`) é só citado: ele **não aparece no texto da especificação de 16/10/2026** — **[a confirmar]** se continua no explainer.
 
 ## Uso
 
 ```bash
-python3 agente-ready.py https://inema.club --saida ../../exemplos/agente-ready/inema.club
-python3 agente-ready.py https://news.inema.pro --paginas 8
-python3 agente-ready.py https://inematds.github.io/rea-engenharia-reversa/guia/
+python3 agente-ready.py https://arckhe --saida ../../exemplos/agente-ready/arckhe
+python3 agente-ready.py https://news.arckhe.pro --paginas 8
+python3 agente-ready.py https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/
 python3 agente-ready.py --help
 ```
 
@@ -66,7 +66,7 @@ Requisições por site: ~10 a 25 (robots, sitemap, home + `--paginas` páginas e
 - "Sem depender de JS" mede palavras no HTML entregue. O Google renderiza JavaScript; se cada robô de IA renderiza ou não, **[a confirmar por robô]** (não há documentação oficial de todos).
 - Teste de CDN só vê regra por User-Agent, não bloqueio por IP verificado (ver README do `auditor`).
 - Detecção de WebMCP é estática: ferramenta registrada por script de outra origem, carregado depois ou dentro de iframe não aparece.
-- Os pesos são uma decisão editorial do INEMA, com fonte para o **porquê** de cada critério — não para o número. Mude `pesos.json` e rode de novo.
+- Os pesos são uma decisão editorial do ARCKHÉ AI, com fonte para o **porquê** de cada critério — não para o número. Mude `pesos.json` e rode de novo.
 
 ## Código e testes
 

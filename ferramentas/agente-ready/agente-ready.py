@@ -276,7 +276,7 @@ def main(argv=None):
         description="Nota de prontidão do site para IA e agentes (0–100) com pesos públicos em pesos.json: acesso "
                     "dos robôs (robots por finalidade, CDN), entidade, conteúdo extraível, descoberta, WebMCP "
                     "(document.modelContext) e formulários. Só leitura, sem API.",
-        epilog="Exemplo: python3 agente-ready.py https://inema.club --saida ../../exemplos/agente-ready/inema.club")
+        epilog="Exemplo: python3 agente-ready.py https://arckhe --saida ../../exemplos/agente-ready/arckhe")
     ap.add_argument("url", help="URL inicial (home ou pasta de um guia no github.io)")
     ap.add_argument("--paginas", type=int, default=4, help="páginas do sitemap além da home (padrão 4, teto 50)")
     ap.add_argument("--max-scripts", type=int, default=8, help="scripts de mesma origem lidos na busca por WebMCP (padrão 8)")

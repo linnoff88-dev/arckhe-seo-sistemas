@@ -8,8 +8,8 @@
     "webmcp": 29
   },
   "evidencias": {
-    "inicio": "https://news.inema.pro/",
-    "host": "news.inema.pro",
+    "inicio": "https://news.arckhe.pro/",
+    "host": "news.arckhe.pro",
     "robots_status": 200,
     "robots": {
       "Googlebot": true,
@@ -28,11 +28,11 @@
     "https": true,
     "sitemap_urls": 690,
     "paginas": [
-      "https://news.inema.pro/",
-      "https://news.inema.pro/en/",
-      "https://news.inema.pro/es/noticias/aventurasinemavideo/",
-      "https://news.inema.pro/noticias/areas-do-inema-eventos-v6-2/",
-      "https://news.inema.pro/en/noticias/agent-skills/"
+      "https://news.arckhe.pro/",
+      "https://news.arckhe.pro/en/",
+      "https://news.arckhe.pro/es/noticias/aventurasinemavideo/",
+      "https://news.arckhe.pro/noticias/areas-do-arckhe-eventos-v6-2/",
+      "https://news.arckhe.pro/en/noticias/agent-skills/"
     ],
     "webmcp": {
       "document": false,

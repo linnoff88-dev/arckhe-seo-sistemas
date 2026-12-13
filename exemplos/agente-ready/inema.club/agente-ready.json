@@ -9,8 +9,8 @@
     "formularios": 100
   },
   "evidencias": {
-    "inicio": "https://www.inema.club/",
-    "host": "www.inema.club",
+    "inicio": "https://linnoff88-dev.github.io/arckhe-seo-sistemas/",
+    "host": "https://linnoff88-dev.github.io/arckhe-seo-sistemas/arckhe-seo-sistemas",
     "robots_status": 200,
     "robots": {
       "Googlebot": true,
@@ -29,11 +29,11 @@
     "https": true,
     "sitemap_urls": 182,
     "paginas": [
-      "https://www.inema.club/",
-      "https://www.inema.club/en/",
-      "https://www.inema.club/conhecimento/canais-oficiais-do-inema/",
-      "https://www.inema.club/cursos/297-design-essencial-no-figma-para-criadores/",
-      "https://www.inema.club/cursos/271-gestao-de-ia-plano-do-curso/"
+      "https://linnoff88-dev.github.io/arckhe-seo-sistemas/",
+      "https://linnoff88-dev.github.io/arckhe-seo-sistemas/en/",
+      "https://linnoff88-dev.github.io/arckhe-seo-sistemas/conhecimento/canais-oficiais-do-arckhe/",
+      "https://linnoff88-dev.github.io/arckhe-seo-sistemas/cursos/297-design-essencial-no-figma-para-criadores/",
+      "https://linnoff88-dev.github.io/arckhe-seo-sistemas/cursos/271-gestao-de-ia-plano-do-curso/"
     ],
     "webmcp": {
       "document": true,

@@ -1,7 +1,7 @@
 """relatorio.py — código comum de saída das ferramentas inemaseo-sistemas.
 
 Só biblioteca padrão. Gera:
-- relatório HTML self-contained no padrão INEMA dark (DESIGN.md: preto #0c0c10, amarelo #FACC15,
+- relatório HTML self-contained no padrão ARCKHÉ AI dark (DESIGN.md: preto #0c0c10, amarelo #FACC15,
   títulos Sora, corpo Inter, 16px; prioridade sempre com rótulo, nunca só cor);
 - JSON e CSV para outra ferramenta ler.
 

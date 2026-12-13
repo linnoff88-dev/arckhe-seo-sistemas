@@ -1,6 +1,6 @@
 # inemaseo-sistemas
 
-[![inemaseo-sistemas](guia/assets/banner-es.jpg)](https://inematds.github.io/inemaseo-sistemas/guia/es/)
+[![inemaseo-sistemas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,13 +10,13 @@ inemaseo-sistemas es un conjunto de cinco programas gratuitos para cuidar el SEO
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/inemaseo-sistemas/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=R5jHoJJzi4I
 
 El "Semrush abierto" de **tu propio sitio**: 5 herramientas de línea de comandos que corren en tu computadora, solo con Python 3.10+ (biblioteca estándar), sin API de pago y sin cuenta en ningún servicio además de Search Console y Bing Webmaster, que son gratuitos. Licencia MIT.
 
-Forma parte de [inemaSEO](https://eventos.inema.pro/inemaseo/) y es la base del curso 7 de la Formación inemaSEO.
+Forma parte de [inemaSEO](https://eventos.arckhe.pro/inemaseo/) y es la base del curso 7 de la Formación inemaSEO.
 
 | herramienta | qué responde | de dónde viene el dato |
 |---|---|---|
@@ -28,11 +28,11 @@ Forma parte de [inemaSEO](https://eventos.inema.pro/inemaseo/) y es la base del 
 
 ## Empezar
 ```bash
-git clone https://github.com/inematds/inemaseo-sistemas && cd inemaseo-sistemas
+git clone https://github.com/linnoff88-dev/arckhe-seo-sistemas && cd inemaseo-sistemas
 python3 ferramentas/auditor/auditor.py https://seusite.com --max 50
 python3 ferramentas/agente-ready/agente-ready.py https://seusite.com
 ```
-Cada carpeta tiene su propio README con todos los comandos, el límite honesto de la herramienta y las fuentes. Ejemplos reales (sitios de INEMA, 19/10/2026) en [exemplos/](exemplos/) (en portugués).
+Cada carpeta tiene su propio README con todos los comandos, el límite honesto de la herramienta y las fuentes. Ejemplos reales (sitios de ARCKHÉ AI, 19/10/2026) en [exemplos/](exemplos/) (en portugués).
 
 ## Qué se puede y qué no se puede hacer gratis
 Se puede: auditoría técnica, historial de Search Console, citas oficiales de Bing, robots de IA en el log, nota de preparación. **No se puede** sin datos de pago: volumen exacto de búsqueda, dificultad de palabra clave, SERP de la competencia, backlinks completos y monitor automático de las respuestas de las IA. Para eso existen DataForSEO, Firecrawl, Apify, Semrush y Ahrefs — opcionales, fuera de este repo. Comparativo en [docs/ESPEC.md](docs/ESPEC.md) (en portugués).

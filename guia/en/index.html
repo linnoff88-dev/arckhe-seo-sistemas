@@ -1,37 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>inemaseo-sistemas — the open Semrush for your own site</title>
 <meta name="description" content="5 local, free command-line tools for the SEO of your own site: Search Console history, AI citations in Bing, AI bots in the log, technical auditor and an agent-readiness score. Standard Python, no paid API, MIT.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/inemaseo-sistemas/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/inemaseo-sistemas/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/inemaseo-sistemas/guia/es/">
-<link rel="canonical" href="https://inematds.github.io/inemaseo-sistemas/guia/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/es/">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/en/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     --ambs:rgba(250,204,21,.13); --bad:#f0918a;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ambs:rgba(250,204,21,.28); --bad:#a83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
-  body.light .step .b{background:#FACC15}
-  body.light .bar i{background:#EAB308}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
+  body.light .step .b{background:#6C67BD}
+  body.light .bar i{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -47,8 +48,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--ambs)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -95,7 +96,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .bars{display:grid;gap:12px;margin:6px 0 4px}
@@ -123,9 +124,7 @@
   <a class="brand" href="#top"><span class="emoji">🔎</span> inemaseo-sistemas</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">What it is</a>
@@ -136,7 +135,7 @@
     <a class="sec" href="#curso">Course</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/inemaseo-sistemas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-seo-sistemas" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -149,7 +148,7 @@
       <p class="lead">Five command-line tools that run on your computer, with just Python, no paid API and no account on any service other than Search Console and Bing Webmaster, which are free.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/inematds/inemaseo-sistemas" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-seo-sistemas" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-en.jpg" alt="Banner: the open Semrush for your own site — 5 local tools, no paid API"></figure>
@@ -172,7 +171,7 @@
 <section id="oque"><div class="wrap">
   <span class="chip">What it is</span>
   <h2>Five questions, five tools</h2>
-  <p class="sub">Each tool answers one question, reads data you already have and delivers an HTML report (INEMA standard) plus JSON and CSV for another tool to read.</p>
+  <p class="sub">Each tool answers one question, reads data you already have and delivers an HTML report (ARCKHÉ AI standard) plus JSON and CSV for another tool to read.</p>
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Banner: the open Semrush for your site, with the five tools gsc-historico, bing-ia, botlog, auditor and agente-ready" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><div class="num">1</div><h3>📈 gsc-historico</h3><p>How many searches <strong>without your brand</strong> found you, week by week, forever. Search Console only keeps 16 months; here it stays in a SQLite database that never deletes.</p><p class="src"><b>Data:</b> CSV from <code>gsc_semanal.py</code> (Search Console)</p></div>
@@ -208,7 +207,7 @@
   <p class="sub">For the auditor and agente-ready, Python and an internet connection are enough. The other three need a file from you.</p>
   <div class="grid g3">
     <div class="card"><h3>Python 3.10+ and git</h3><p>Standard library only: there is no <code>pip install</code>.</p><pre><span class="k">python3</span> --version
-<span class="k">git</span> clone https://github.com/inematds/inemaseo-sistemas
+<span class="k">git</span> clone https://github.com/linnoff88-dev/arckhe-seo-sistemas
 <span class="k">cd</span> inemaseo-sistemas</pre></div>
     <div class="card"><h3>Search Console and Bing</h3><p>For <strong>gsc-historico</strong>: the CSVs from <code>gsc_semanal.py</code> (<code>inemaseo-metodo</code> repository). For <strong>bing-ia</strong>: the CSV exported from AI Performance in the Bing Webmaster panel (there is no API for this data).</p></div>
     <div class="card"><h3>Access log</h3><p>For <strong>botlog</strong>: the access log of your nginx/Apache or the Cloudflare Logpush JSON. Read-only, for example:</p><pre><span class="k">ssh</span> root@YOUR_SERVER <span class="s">'cd /var/log/nginx; zcat -f access.log.*.gz; cat access.log.1 access.log'</span> > /tmp/site.log</pre></div>
@@ -238,14 +237,14 @@
     <h3>Keep Search Console forever</h3>
     <p>Import the CSV folder (re-importing doesn't duplicate) and generate the week's report: brand × non-brand × anonymous, queries that rose and fell, content agenda (new query with no owner page) and pages with impressions and 0 clicks.</p>
 <pre><span class="k">python3</span> ferramentas/gsc-historico/gsc_historico.py importar exemplos/gsc-historico/entrada --db dados/gsc.sqlite
-<span class="k">python3</span> ferramentas/gsc-historico/gsc_historico.py relatorio --db dados/gsc.sqlite --site inema.club --saida saida/inema.club</pre>
+<span class="k">python3</span> ferramentas/gsc-historico/gsc_historico.py relatorio --db dados/gsc.sqlite --site arckhe --saida saida/arckhe</pre>
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
     <h3>See where Bing's AI cites you</h3>
     <p>Import the AI Performance CSVs and cross-reference them with the gsc-historico database. If the tool doesn't recognize the columns, it asks for the map with <code>--colunas</code> (Microsoft doesn't document the export).</p>
 <pre><span class="k">python3</span> ferramentas/bing-ia/bing_ia.py importar exemplos/bing-ia/entrada/*.csv --db dados/bing.sqlite
-<span class="k">python3</span> ferramentas/bing-ia/bing_ia.py relatorio --db dados/bing.sqlite --gsc-db dados/gsc.sqlite --site inema.pro --saida saida/inema.pro</pre>
+<span class="k">python3</span> ferramentas/bing-ia/bing_ia.py relatorio --db dados/bing.sqlite --gsc-db dados/gsc.sqlite --site arckhe.pro --saida saida/arckhe.pro</pre>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
@@ -264,28 +263,28 @@
 
 <section id="exemplos"><div class="wrap">
   <span class="chip">Real findings · 10/19/2026</span>
-  <h2>What the tools found on INEMA's sites</h2>
-  <p class="sub">The repository's examples were generated for real on 10/19/2026, using only GET on public INEMA sites. Each report opens in the browser.</p>
+  <h2>What the tools found on ARCKHÉ AI's sites</h2>
+  <p class="sub">The repository's examples were generated for real on 10/19/2026, using only GET on public ARCKHÉ AI sites. Each report opens in the browser.</p>
 
   <div class="card" style="margin-bottom:16px">
     <span class="tag real">agente-ready · real</span>
     <h3>AI and agent readiness score (0–100)</h3>
     <div class="bars" style="margin-top:14px">
-      <div class="bar"><span>inema.club</span><em><i style="width:93%"></i></em><b>93</b></div>
-      <div class="bar"><span>news.inema.pro</span><em><i style="width:72%"></i></em><b>72</b></div>
-      <div class="bar"><span>eventos.inema.pro</span><em><i style="width:69%"></i></em><b>69</b></div>
+      <div class="bar"><span>arckhe</span><em><i style="width:93%"></i></em><b>93</b></div>
+      <div class="bar"><span>news.arckhe.pro</span><em><i style="width:72%"></i></em><b>72</b></div>
+      <div class="bar"><span>eventos.arckhe.pro</span><em><i style="width:69%"></i></em><b>69</b></div>
       <div class="bar"><span>rea-engenharia-reversa guide</span><em><i style="width:54%"></i></em><b>54</b></div>
     </div>
-    <p class="src">On the last three, the <b>entity</b> category came in at 0 (no Organization/Person with <code>@id</code> in the JSON-LD) and <b>WebMCP</b> at 29 (no tool registered). inema.club registers a WebMCP tool and scored 100 in that category. · <a href="exemplos/agente-ready/inema.club/relatorio.html">inema.club</a> · <a href="exemplos/agente-ready/eventos.inema.pro/relatorio.html">eventos</a> · <a href="exemplos/agente-ready/news.inema.pro/relatorio.html">news</a> · <a href="exemplos/agente-ready/github.io-rea-engenharia-reversa/relatorio.html">REA guide</a></p>
+    <p class="src">On the last three, the <b>entity</b> category came in at 0 (no Organization/Person with <code>@id</code> in the JSON-LD) and <b>WebMCP</b> at 29 (no tool registered). arckhe registers a WebMCP tool and scored 100 in that category. · <a href="exemplos/agente-ready/arckhe/relatorio.html">arckhe</a> · <a href="exemplos/agente-ready/eventos.arckhe.pro/relatorio.html">eventos</a> · <a href="exemplos/agente-ready/news.arckhe.pro/relatorio.html">news</a> · <a href="exemplos/agente-ready/github.io-rea-engenharia-reversa/relatorio.html">REA guide</a></p>
   </div>
 
   <div class="grid g3">
-    <div class="card"><span class="tag real">auditor · real</span><h3>inema.club</h3><div class="big">50 pages</div><p>1 important finding: 2 course pages with fewer than 80 words in the delivered HTML (77 and 78). Among the improvements: 28 titles outside the 15–65 character range (a practical range, not a Google rule) and an entity without <code>@id</code>.</p><p class="src"><a href="exemplos/auditor/inema.club/relatorio.html">open report</a></p></div>
-    <div class="card"><span class="tag real">auditor · real</span><h3>eventos.inema.pro</h3><div class="big">0 critical</div><p>No critical or important findings across 50 pages. 4 improvements: long titles, repeated titles, more than one H1 and pages without JSON-LD.</p><p class="src"><a href="exemplos/auditor/eventos.inema.pro/relatorio.html">open report</a></p></div>
+    <div class="card"><span class="tag real">auditor · real</span><h3>arckhe</h3><div class="big">50 pages</div><p>1 important finding: 2 course pages with fewer than 80 words in the delivered HTML (77 and 78). Among the improvements: 28 titles outside the 15–65 character range (a practical range, not a Google rule) and an entity without <code>@id</code>.</p><p class="src"><a href="exemplos/auditor/arckhe/relatorio.html">open report</a></p></div>
+    <div class="card"><span class="tag real">auditor · real</span><h3>eventos.arckhe.pro</h3><div class="big">0 critical</div><p>No critical or important findings across 50 pages. 4 improvements: long titles, repeated titles, more than one H1 and pages without JSON-LD.</p><p class="src"><a href="exemplos/auditor/eventos.arckhe.pro/relatorio.html">open report</a></p></div>
     <div class="card"><span class="tag real">auditor · real</span><h3>guide on GitHub Pages</h3><div class="big">2 important</div><p>On the rea-engenharia-reversa guide: sitemap not found and 3 pages without a canonical link. The robots.txt of <code>github.io</code> belongs to another repository.</p><p class="src"><a href="exemplos/auditor/github.io-rea-engenharia-reversa/relatorio.html">open report</a></p></div>
-    <div class="card"><span class="tag real">gsc-historico · real</span><h3>inema.club, week 10/05–10/11</h3><div class="big">157</div><p>impressions from searches without the brand, with 0 clicks (out of 702 impressions in total). The report pulled out 18 queries for the content agenda and 5 pages with impressions and no clicks.</p><p class="src"><a href="exemplos/gsc-historico/saida-inema.club/relatorio.html">open report</a></p></div>
-    <div class="card"><span class="tag real">botlog · real</span><h3>desenho.inema.pro</h3><div class="big">8 of 3,082</div><p>log lines from 10/05 to 10/19 were from a bot with an official IP: GPTBot (4), ClaudeBot (2) and OAI-SearchBot (2). The rest (people, scanners, <code>curl</code>) was removed by <code>filtrar</code>.</p><p class="src"><a href="exemplos/botlog/saida-real/relatorio.html">open report</a></p></div>
-    <div class="card"><span class="tag">bing-ia · fictitious</span><h3>Labeled example</h3><p>The bing-ia example uses a CSV with <strong>made-up numbers</strong> (the URLs are real ones from inema.pro), cross-referenced with the real gsc-historico database. The column names are a guess <strong>[to be confirmed]</strong> with a real export.</p><p class="src"><a href="exemplos/bing-ia/saida/relatorio.html">open report</a></p></div>
+    <div class="card"><span class="tag real">gsc-historico · real</span><h3>arckhe, week 10/05–10/11</h3><div class="big">157</div><p>impressions from searches without the brand, with 0 clicks (out of 702 impressions in total). The report pulled out 18 queries for the content agenda and 5 pages with impressions and no clicks.</p><p class="src"><a href="exemplos/gsc-historico/saida-arckhe/relatorio.html">open report</a></p></div>
+    <div class="card"><span class="tag real">botlog · real</span><h3>desenho.arckhe.pro</h3><div class="big">8 of 3,082</div><p>log lines from 10/05 to 10/19 were from a bot with an official IP: GPTBot (4), ClaudeBot (2) and OAI-SearchBot (2). The rest (people, scanners, <code>curl</code>) was removed by <code>filtrar</code>.</p><p class="src"><a href="exemplos/botlog/saida-real/relatorio.html">open report</a></p></div>
+    <div class="card"><span class="tag">bing-ia · fictitious</span><h3>Labeled example</h3><p>The bing-ia example uses a CSV with <strong>made-up numbers</strong> (the URLs are real ones from arckhe.pro), cross-referenced with the real gsc-historico database. The column names are a guess <strong>[to be confirmed]</strong> with a real export.</p><p class="src"><a href="exemplos/bing-ia/saida/relatorio.html">open report</a></p></div>
   </div>
 </div></section>
 
@@ -309,7 +308,7 @@
         <li><span class="x">✕</span><strong>Complete backlinks</strong></li>
         <li><span class="x">✕</span><strong>Automatic monitor</strong> of AI answers</li>
       </ul>
-      <p class="mut" style="margin-top:14px;font-size:.95rem">For that there are DataForSEO, Firecrawl, Apify, Semrush and Ahrefs: optional, outside this repository. Comparison in <a href="https://github.com/inematds/inemaseo-sistemas/blob/main/docs/ESPEC.md" target="_blank" rel="noopener">docs/ESPEC.md (in Portuguese)</a>.</p></div>
+      <p class="mut" style="margin-top:14px;font-size:.95rem">For that there are DataForSEO, Firecrawl, Apify, Semrush and Ahrefs: optional, outside this repository. Comparison in <a href="https://github.com/linnoff88-dev/arckhe-seo-sistemas/blob/main/docs/ESPEC.md" target="_blank" rel="noopener">docs/ESPEC.md (in Portuguese)</a>.</p></div>
   </div>
   <div class="grid g3" style="margin-top:22px">
     <div class="card"><h3>A sample, not the whole site</h3><p>With <code>--max 50</code> on a site with a thousand URLs, "orphan" means "with no incoming link from the 50 pages read". agente-ready reads the home page and 4 pages: it is a thermometer.</p></div>
@@ -323,17 +322,17 @@
   <h2>Learn to use it in inemaSEO</h2>
   <p class="sub">inemaseo-sistemas is part of inemaSEO and is the basis of course 7 of the Formação inemaSEO.</p>
   <div class="grid g2">
-    <a class="card" href="https://eventos.inema.pro/inemaseo/" target="_blank" rel="noopener"><span class="tag real">Training</span><h3>Formação inemaSEO (in Portuguese)</h3><p>The inemaSEO area, with the training courses.</p><p class="src">eventos.inema.pro/inemaseo</p></a>
-    <a class="card" href="https://inematds.github.io/formacao-inemaseo-sistemas-v72/en/" target="_blank" rel="noopener"><span class="tag real">Course 7 of 7</span><h3>inemaSEO 7 — Systems: build your own open Semrush</h3><p>The course that teaches these five tools, in 8 lessons with real output. Also available in Portuguese and Spanish.</p><p class="src">inematds.github.io/formacao-inemaseo-sistemas-v72/en</p></a>
+    <a class="card" href="https://eventos.arckhe.pro/inemaseo/" target="_blank" rel="noopener"><span class="tag real">Training</span><h3>Formação inemaSEO (in Portuguese)</h3><p>The inemaSEO area, with the training courses.</p><p class="src">eventos.arckhe.pro/inemaseo</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-seo-sistemas/formacao-inemaseo-sistemas-v72/en/" target="_blank" rel="noopener"><span class="tag real">Course 7 of 7</span><h3>inemaSEO 7 — Systems: build your own open Semrush</h3><p>The course that teaches these five tools, in 8 lessons with real output. Also available in Portuguese and Spanish.</p><p class="src">https://linnoff88-dev.github.io/arckhe-seo-sistemas/formacao-inemaseo-sistemas-v72/en</p></a>
   </div>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Python 3.10+</div><div class="pill">standard library</div><div class="pill">SQLite</div><div class="pill">MIT</div>
-    <p style="margin-top:18px">inemaseo-sistemas · part of <a href="https://eventos.inema.pro/inemaseo/" target="_blank" rel="noopener">inemaSEO</a> ·
-      <a href="https://github.com/inematds/inemaseo-sistemas">inematds/inemaseo-sistemas</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+    <p style="margin-top:18px">inemaseo-sistemas · part of <a href="https://eventos.arckhe.pro/inemaseo/" target="_blank" rel="noopener">inemaSEO</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-seo-sistemas">linnoff88-dev/inemaseo-sistemas</a> ·
+      <a href="https://arckhe">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

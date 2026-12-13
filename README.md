@@ -1,6 +1,6 @@
 # inemaseo-sistemas
 
-[![inemaseo-sistemas](guia/assets/banner.jpg)](https://inematds.github.io/inemaseo-sistemas/guia/)
+[![inemaseo-sistemas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,13 +10,13 @@ O inemaseo-sistemas é um conjunto de cinco programas gratuitos para cuidar do S
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/inemaseo-sistemas/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/**
 
 🎬 Vídeo: https://www.youtube.com/watch?v=R5jHoJJzi4I
 
 O "Semrush aberto" do **seu próprio site**: 5 ferramentas de linha de comando que rodam no seu computador, só com Python 3.10+ (biblioteca padrão), sem API paga e sem conta em serviço nenhum além do Search Console e do Bing Webmaster, que são grátis. Licença MIT.
 
-Faz parte do [inemaSEO](https://eventos.inema.pro/inemaseo/) e é a base do curso 7 da Formação inemaSEO.
+Faz parte do [inemaSEO](https://eventos.arckhe.pro/inemaseo/) e é a base do curso 7 da Formação inemaSEO.
 
 | ferramenta | o que responde | de onde vem o dado |
 |---|---|---|
@@ -28,11 +28,11 @@ Faz parte do [inemaSEO](https://eventos.inema.pro/inemaseo/) e é a base do curs
 
 ## Começar
 ```bash
-git clone https://github.com/inematds/inemaseo-sistemas && cd inemaseo-sistemas
+git clone https://github.com/linnoff88-dev/arckhe-seo-sistemas && cd inemaseo-sistemas
 python3 ferramentas/auditor/auditor.py https://seusite.com --max 50
 python3 ferramentas/agente-ready/agente-ready.py https://seusite.com
 ```
-Cada pasta tem o próprio README com todos os comandos, o limite honesto da ferramenta e as fontes. Exemplos reais (sites do INEMA, 19/10/2026) em [exemplos/](exemplos/).
+Cada pasta tem o próprio README com todos os comandos, o limite honesto da ferramenta e as fontes. Exemplos reais (sites do ARCKHÉ AI, 19/10/2026) em [exemplos/](exemplos/).
 
 ## O que dá e o que não dá para fazer de graça
 Dá: auditoria técnica, histórico do Search Console, citações oficiais do Bing, robôs de IA no log, nota de prontidão. **Não dá** sem dado pago: volume exato de busca, dificuldade de palavra-chave, SERP de concorrente, backlinks completos e monitor automático das respostas das IAs. Para isso existem DataForSEO, Firecrawl, Apify, Semrush e Ahrefs — opcionais, fora deste repo. Comparativo em [docs/ESPEC.md](docs/ESPEC.md).
@@ -43,5 +43,5 @@ for t in ferramentas/*/; do [ -d $t/tests ] && python3 -m unittest discover -s $
 ```
 
 ---
-**English:** [README.en.md](README.en.md) · guide: https://inematds.github.io/inemaseo-sistemas/guia/en/
-**Español:** [README.es.md](README.es.md) · guía: https://inematds.github.io/inemaseo-sistemas/guia/es/
+**English:** [README.en.md](README.en.md) · guide: https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/en/
+**Español:** [README.es.md](README.es.md) · guía: https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/es/
