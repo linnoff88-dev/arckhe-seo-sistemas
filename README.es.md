@@ -1,12 +1,12 @@
-# inemaseo-sistemas
+# arckhe-seo-sistemas
 
-[![inemaseo-sistemas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/es/)
+[![arckhe-seo-sistemas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-inemaseo-sistemas es un conjunto de cinco programas gratuitos para cuidar el SEO (cómo aparece el sitio en Google y en las IA) de **tu propio** sitio. Sirve para quien tiene un sitio y quiere saber qué está roto, quién lo encuentra, qué robots de IA leen las páginas y si el sitio está listo para agentes de IA. Todo corre en tu computadora, con Python 3.10 o más nuevo, usando solo datos gratuitos: el sitio, el log del servidor y los archivos que Search Console y Bing Webmaster permiten descargar.
+arckhe-seo-sistemas es un conjunto de cinco programas gratuitos para cuidar el SEO (cómo aparece el sitio en Google y en las IA) de **tu propio** sitio. Sirve para quien tiene un sitio y quiere saber qué está roto, quién lo encuentra, qué robots de IA leen las páginas y si el sitio está listo para agentes de IA. Todo corre en tu computadora, con Python 3.10 o más nuevo, usando solo datos gratuitos: el sitio, el log del servidor y los archivos que Search Console y Bing Webmaster permiten descargar.
 
 ## 📖 Guía de uso
 
@@ -16,7 +16,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 
 El "Semrush abierto" de **tu propio sitio**: 5 herramientas de línea de comandos que corren en tu computadora, solo con Python 3.10+ (biblioteca estándar), sin API de pago y sin cuenta en ningún servicio además de Search Console y Bing Webmaster, que son gratuitos. Licencia MIT.
 
-Forma parte de [inemaSEO](https://eventos.arckhe.pro/inemaseo/) y es la base del curso 7 de la Formación inemaSEO.
+Forma parte de [ARCKHÉ SEO](https://eventos.arckhe.pro/inemaseo/) y es la base del curso 7 de la Formación ARCKHÉ SEO.
 
 | herramienta | qué responde | de dónde viene el dato |
 |---|---|---|
@@ -28,7 +28,7 @@ Forma parte de [inemaSEO](https://eventos.arckhe.pro/inemaseo/) y es la base del
 
 ## Empezar
 ```bash
-git clone https://github.com/linnoff88-dev/arckhe-seo-sistemas && cd inemaseo-sistemas
+git clone https://github.com/linnoff88-dev/arckhe-seo-sistemas && cd arckhe-seo-sistemas
 python3 ferramentas/auditor/auditor.py https://seusite.com --max 50
 python3 ferramentas/agente-ready/agente-ready.py https://seusite.com
 ```

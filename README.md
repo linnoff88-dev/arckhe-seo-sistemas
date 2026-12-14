@@ -1,12 +1,12 @@
-# inemaseo-sistemas
+# arckhe-seo-sistemas
 
-[![inemaseo-sistemas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/)
+[![arckhe-seo-sistemas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-sistemas/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-O inemaseo-sistemas é um conjunto de cinco programas gratuitos para cuidar do SEO (como o site aparece no Google e nas IAs) do **seu próprio** site. Serve para quem tem um site e quer saber o que está quebrado, quem te encontra, quais robôs de IA leem as páginas e se o site está pronto para agentes de IA. Tudo roda no seu computador, com o Python 3.10 ou mais novo, usando só dado grátis: o site, o log do servidor e os arquivos que o Search Console e o Bing Webmaster deixam baixar.
+O arckhe-seo-sistemas é um conjunto de cinco programas gratuitos para cuidar do SEO (como o site aparece no Google e nas IAs) do **seu próprio** site. Serve para quem tem um site e quer saber o que está quebrado, quem te encontra, quais robôs de IA leem as páginas e se o site está pronto para agentes de IA. Tudo roda no seu computador, com o Python 3.10 ou mais novo, usando só dado grátis: o site, o log do servidor e os arquivos que o Search Console e o Bing Webmaster deixam baixar.
 
 ## 📖 Guia de uso
 
@@ -16,7 +16,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 O "Semrush aberto" do **seu próprio site**: 5 ferramentas de linha de comando que rodam no seu computador, só com Python 3.10+ (biblioteca padrão), sem API paga e sem conta em serviço nenhum além do Search Console e do Bing Webmaster, que são grátis. Licença MIT.
 
-Faz parte do [inemaSEO](https://eventos.arckhe.pro/inemaseo/) e é a base do curso 7 da Formação inemaSEO.
+Faz parte do [ARCKHÉ SEO](https://eventos.arckhe.pro/inemaseo/) e é a base do curso 7 da Formação ARCKHÉ SEO.
 
 | ferramenta | o que responde | de onde vem o dado |
 |---|---|---|
@@ -28,7 +28,7 @@ Faz parte do [inemaSEO](https://eventos.arckhe.pro/inemaseo/) e é a base do cur
 
 ## Começar
 ```bash
-git clone https://github.com/linnoff88-dev/arckhe-seo-sistemas && cd inemaseo-sistemas
+git clone https://github.com/linnoff88-dev/arckhe-seo-sistemas && cd arckhe-seo-sistemas
 python3 ferramentas/auditor/auditor.py https://seusite.com --max 50
 python3 ferramentas/agente-ready/agente-ready.py https://seusite.com
 ```

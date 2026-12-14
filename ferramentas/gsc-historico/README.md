@@ -1,6 +1,6 @@
 # gsc-historico
 
-Guarda o Google Search Console para sempre. A interface e a API do Search Console guardam 16 meses de dados de desempenho ([Google, 2018](https://developers.google.com/search/blog/2018/01/introducing-new-search-console)). Esta ferramenta importa os CSV semanais do `gsc_semanal.py` (repositório `inemaseo-metodo`) num banco SQLite local que nunca apaga nada, e gera um relatório.
+Guarda o Google Search Console para sempre. A interface e a API do Search Console guardam 16 meses de dados de desempenho ([Google, 2018](https://developers.google.com/search/blog/2018/01/introducing-new-search-console)). Esta ferramenta importa os CSV semanais do `gsc_semanal.py` (repositório `arckhe-seo-metodo`) num banco SQLite local que nunca apaga nada, e gera um relatório.
 
 ## O que o relatório mostra
 
@@ -60,4 +60,4 @@ Toda semana, depois do `gsc_semanal.py`, rode o `importar` apontando para a past
 python3 -m unittest discover -s tests   # 10 testes, sem rede
 ```
 
-O exemplo em [`exemplos/gsc-historico/`](../../exemplos/gsc-historico/) usa os CSV reais de arckhe e arckhe.pro (16/09 a 11/10/2026), os mesmos números que já aparecem nos relatórios públicos do inemaSEO; uma consulta que parecia nome de pessoa foi retirada.
+O exemplo em [`exemplos/gsc-historico/`](../../exemplos/gsc-historico/) usa os CSV reais de arckhe e arckhe.pro (16/09 a 11/10/2026), os mesmos números que já aparecem nos relatórios públicos do ARCKHÉ SEO; uma consulta que parecia nome de pessoa foi retirada.

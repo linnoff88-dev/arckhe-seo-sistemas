@@ -1,4 +1,4 @@
-# inemaseo-sistemas — especificação (19/10/2026)
+# arckhe-seo-sistemas — especificação (19/10/2026)
 
 O "Semrush aberto" do próprio site: 5 ferramentas de linha de comando, MIT, que rodam local, sem API paga, só com dado grátis do seu site. Nasce do `inemaseo-metodo` (scripts das etapas 1, 3 e 10) e alimenta o curso 7 da Formação inemaSEO. Base da pesquisa: `~/projetos/wifi/longrun/2026-10-19-formacao-inemaseo-v72/SISTEMAS-SEO-FERRAMENTAS.md` e `TENDENCIAS-SEO-GEO-2026-10.md`.
 

@@ -1,6 +1,6 @@
 # auditor
 
-Raio-x de SEO técnico do **HTML que o servidor entrega** (o que um robô vê sem rodar JavaScript). Evolução do `inemaseo-metodo/tools/auditoria.sh`: em vez de olhar 1 página por vez com `curl`, rastreia o site com educação e confere cada página. Só Python padrão, só leitura, nenhuma API.
+Raio-x de SEO técnico do **HTML que o servidor entrega** (o que um robô vê sem rodar JavaScript). Evolução do `arckhe-seo-metodo/tools/auditoria.sh`: em vez de olhar 1 página por vez com `curl`, rastreia o site com educação e confere cada página. Só Python padrão, só leitura, nenhuma API.
 
 ## O que confere
 
